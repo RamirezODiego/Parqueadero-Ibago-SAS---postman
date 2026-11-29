@@ -1,0 +1,15 @@
+{
+  "name": "api-parqueadero-ibago",
+  "version": "1.0.0",
+  "description": "API REST del software Parqueadero Ibago SAS - SENA GA7-220501096-AA5-EV01",
+  "author": "Diego Fernando Ramirez Ortiz",
+  "main": "src/server.js",
+  "scripts": { "start": "node src/server.js", "dev": "node --watch src/server.js" },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "better-sqlite3": "^11.3.0",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "jsonwebtoken": "^9.0.2"
+  }
+}
