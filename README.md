@@ -12,3 +12,4 @@ La API queda en http://localhost:3000. Documentación de cada servicio: [docs/AP
 
 ## Servicios
 Autenticación · Tipos de vehículo/tarifas · Espacios · Vehículos · Registros (ingreso/salida con cobro) · Reportes
+# Parqueadero-Ibago-SAS---postman
